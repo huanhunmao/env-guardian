@@ -1,0 +1,31 @@
+{
+  "name": "env-guardian",
+  "version": "0.1.0",
+  "description": "\ud83d\udee1\ufe0f Scan your repo for environment variables, generate .env.example, validate .env, and safely load typed config.",
+  "bin": {
+    "env-guardian": "bin/cli.js"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "node bin/cli.js --help",
+    "scan": "node bin/cli.js scan",
+    "generate": "node bin/cli.js generate",
+    "validate": "node bin/cli.js validate",
+    "types": "node bin/cli.js types"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "validation",
+    "cli",
+    "typescript",
+    "node"
+  ],
+  "author": "Open Source Community",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "dotenv": "^16.4.5",
+    "minimist": "^1.2.8"
+  }
+}

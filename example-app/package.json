@@ -1,0 +1,11 @@
+{
+  "name": "example-app-using-env-guardian",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scan": "env-guardian scan",
+    "generate": "env-guardian generate",
+    "validate": "env-guardian validate"
+  },
+  "devDependencies": {}
+}
